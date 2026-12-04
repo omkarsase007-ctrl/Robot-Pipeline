@@ -1,0 +1,19 @@
+# Direct dependencies, pinned to exact versions.
+# NOTE: after `pip install -r requirements.txt` succeeds on your machine, run
+#   pip freeze > requirements.lock.txt
+# and commit that too so transitive dependencies are pinned as well.
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+Pillow==10.4.0
+torch==2.5.1
+torchvision==0.20.1
+timm==1.0.11
+transformers==4.46.3
+pycocotools==2.0.8
+playwright==1.49.1
+tensorboard==2.18.0
+wandb==0.19.1
+anthropic==0.40.0
+chromadb==0.5.23
+sentence-transformers==3.3.1
+pytest==8.3.4
