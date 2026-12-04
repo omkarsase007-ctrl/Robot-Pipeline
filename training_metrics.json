@@ -1,0 +1,237 @@
+{
+  "model_architecture": "CustomMultiScaleDetector (MultiBranchStem + ResidualSE + FPN)",
+  "total_parameters": 4768011,
+  "trainable_parameters": 4768011,
+  "device": "cpu",
+  "train_images": 124,
+  "val_images": 31,
+  "num_classes": 5,
+  "class_names": [
+    "circuit board",
+    "microchip",
+    "capacitor",
+    "resistor",
+    "connector"
+  ],
+  "best_epoch": 3,
+  "best_val_loss": 7.9139,
+  "early_stopped": true,
+  "epochs": [
+    {
+      "epoch": 1,
+      "lr": 0.0015,
+      "duration_sec": 49.5,
+      "train_loss": {
+        "total": 521.1033,
+        "obj": 255.5008,
+        "box": 0.8123,
+        "cls": 3.9724,
+        "mask": 0.596
+      },
+      "val_loss": {
+        "total": 26781.0178,
+        "obj": 13360.1675,
+        "box": 0.7793,
+        "cls": 35.3307,
+        "mask": 3.0462
+      },
+      "val_metrics": {
+        "precision": 0.1186,
+        "recall": 0.1117,
+        "f1": 0.0999,
+        "mean_iou": 0.217,
+        "mask_dice": 0.5542
+      },
+      "is_best_checkpoint": true
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0015,
+      "duration_sec": 48.64,
+      "train_loss": {
+        "total": 8.731,
+        "obj": 1.066,
+        "box": 0.7372,
+        "cls": 2.1148,
+        "mask": 0.3188
+      },
+      "val_loss": {
+        "total": 10.6083,
+        "obj": 1.4608,
+        "box": 0.7879,
+        "cls": 2.7053,
+        "mask": 0.3183
+      },
+      "val_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mean_iou": 0.0478,
+        "mask_dice": 0.8687
+      },
+      "is_best_checkpoint": true
+    },
+    {
+      "epoch": 3,
+      "lr": 0.001443,
+      "duration_sec": 46.88,
+      "train_loss": {
+        "total": 8.1484,
+        "obj": 1.0748,
+        "box": 0.7086,
+        "cls": 1.8175,
+        "mask": 0.292
+      },
+      "val_loss": {
+        "total": 7.9139,
+        "obj": 0.9385,
+        "box": 0.7661,
+        "cls": 1.6161,
+        "mask": 0.3654
+      },
+      "val_metrics": {
+        "precision": 0.0357,
+        "recall": 0.004,
+        "f1": 0.0072,
+        "mean_iou": 0.0887,
+        "mask_dice": 0.8666
+      },
+      "is_best_checkpoint": true
+    },
+    {
+      "epoch": 4,
+      "lr": 0.00128,
+      "duration_sec": 49.74,
+      "train_loss": {
+        "total": 7.7226,
+        "obj": 0.9966,
+        "box": 0.6953,
+        "cls": 1.6696,
+        "mask": 0.2959
+      },
+      "val_loss": {
+        "total": 17.7766,
+        "obj": 5.0285,
+        "box": 0.6532,
+        "cls": 3.0993,
+        "mask": 0.3052
+      },
+      "val_metrics": {
+        "precision": 0.6429,
+        "recall": 0.1089,
+        "f1": 0.1852,
+        "mean_iou": 0.3003,
+        "mask_dice": 0.8731
+      },
+      "is_best_checkpoint": false
+    },
+    {
+      "epoch": 5,
+      "lr": 0.001037,
+      "duration_sec": 49.11,
+      "train_loss": {
+        "total": 6.9889,
+        "obj": 0.7303,
+        "box": 0.6714,
+        "cls": 1.616,
+        "mask": 0.2792
+      },
+      "val_loss": {
+        "total": 13.5138,
+        "obj": 2.7542,
+        "box": 0.651,
+        "cls": 3.2903,
+        "mask": 0.3107
+      },
+      "val_metrics": {
+        "precision": 0.7098,
+        "recall": 0.1152,
+        "f1": 0.197,
+        "mean_iou": 0.289,
+        "mask_dice": 0.8709
+      },
+      "is_best_checkpoint": false
+    },
+    {
+      "epoch": 6,
+      "lr": 0.00075,
+      "duration_sec": 52.07,
+      "train_loss": {
+        "total": 6.6895,
+        "obj": 0.7164,
+        "box": 0.6254,
+        "cls": 1.5836,
+        "mask": 0.2531
+      },
+      "val_loss": {
+        "total": 20.1105,
+        "obj": 4.188,
+        "box": 0.698,
+        "cls": 3.3592,
+        "mask": 2.6025
+      },
+      "val_metrics": {
+        "precision": 0.2958,
+        "recall": 0.0537,
+        "f1": 0.0904,
+        "mean_iou": 0.2014,
+        "mask_dice": 0.8441
+      },
+      "is_best_checkpoint": false
+    },
+    {
+      "epoch": 7,
+      "lr": 0.000463,
+      "duration_sec": 49.59,
+      "train_loss": {
+        "total": 6.6225,
+        "obj": 0.6827,
+        "box": 0.6452,
+        "cls": 1.5568,
+        "mask": 0.2274
+      },
+      "val_loss": {
+        "total": 10.4096,
+        "obj": 1.9631,
+        "box": 0.654,
+        "cls": 2.2234,
+        "mask": 0.3548
+      },
+      "val_metrics": {
+        "precision": 0.5759,
+        "recall": 0.0999,
+        "f1": 0.1694,
+        "mean_iou": 0.2725,
+        "mask_dice": 0.8264
+      },
+      "is_best_checkpoint": false
+    },
+    {
+      "epoch": 8,
+      "lr": 0.00022,
+      "duration_sec": 49.3,
+      "train_loss": {
+        "total": 6.3556,
+        "obj": 0.6681,
+        "box": 0.6134,
+        "cls": 1.5023,
+        "mask": 0.2082
+      },
+      "val_loss": {
+        "total": 8.3696,
+        "obj": 1.3494,
+        "box": 0.6439,
+        "cls": 1.7921,
+        "mask": 0.2715
+      },
+      "val_metrics": {
+        "precision": 0.5759,
+        "recall": 0.0962,
+        "f1": 0.164,
+        "mean_iou": 0.2725,
+        "mask_dice": 0.8925
+      },
+      "is_best_checkpoint": false
+    }
+  ]
+}
